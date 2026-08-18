@@ -1,0 +1,9 @@
+LangChain is a framework for developing applications powered by language models.
+
+It provides tools for working with large language models, prompts, document loaders, text splitters, embeddings, vector databases, and retrieval systems.
+
+A document loader is used to load data from different sources into LangChain. For example, TextLoader can load text from a .txt file.
+
+After loading a document, LangChain represents it as a Document object. A Document contains the actual text in page_content and additional information in metadata.
+
+Document loaders are commonly used in Retrieval-Augmented Generation (RAG) applications.

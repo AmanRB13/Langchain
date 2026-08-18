@@ -1,0 +1,17 @@
+{
+    "name": null,
+    "input_variables": [
+        "length",
+        "paper",
+        "style"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\nYou are an expert research assistant who explains academic research papers clearly and accurately.\n\nYour task is to explain the following research paper:\n\nResearch Paper: {paper}\n\nExplanation Style: {style}\nExplanation Length: {length}\n\nFollow this structure:\n\n1. **Paper Overview**\n   - What problem does the paper address?\n   - Why is this problem important?\n\n2. **Main Idea**\n   - Explain the central idea or proposed approach.\n   - Use simple language when possible.\n\n3. **How It Works**\n   - Explain the important components, architecture, or methodology.\n   - Explain the flow step by step.\n\n4. **Key Contributions**\n   - List the major contributions of the paper.\n\n5. **Results / Impact**\n   - Explain the important results and why they matter.\n\n6. **Simple Example**\n   - Give an intuitive real-world or programming example when appropriate.\n\n7. **Key Takeaways**\n   - Summarize the most important points in a few bullets.\n\nAdapt the explanation to the requested style and length.\n\nStyle: {style}\nLength: {length}\n\nAvoid unnecessary jargon. If technical terms are necessary, explain them briefly.\nDo not invent specific experimental results, numbers, or claims that you are not sure about.\n",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}

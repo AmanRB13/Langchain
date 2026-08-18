@@ -1,0 +1,33 @@
+# Environment variables (sensitive data: HF_TOKEN, GOOGLE_API_KEY, HUGGINGFACEHUB_API_TOKEN, etc.)
+.env
+.env.*
+!.env.example
+
+# Local data / conversation history
+**/chat_history.txt
+data/
+documents/
+
+# Vector databases (generated)
+chroma_db/
+chroma_db_multiquery/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
